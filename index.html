@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EXPOVERSE — A World of Brands. Explore participating brands, interactive advertisements, and product stories across chocolate, beauty, fashion, electronics, food, and lifestyle.">
+  <title>EXPOVERSE — Multi-Brand Advertisement Exhibition</title>
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Section 1: Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="EXPOVERSE Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="24" height="24" rx="6" stroke="#397BFF" stroke-width="2"/>
+            <path d="M8.5 14L14 8.5L19.5 14L14 19.5L8.5 14Z" fill="#397BFF"/>
+          </svg>
+        </span>
+        <span class="logo-text">EXPOVERSE</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#brands" class="nav-link">Brands</a></li>
+          <li><a href="#featured" class="nav-link">Featured Ads</a></li>
+          <li><a href="#experience" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#brands" class="btn btn-primary btn-sm nav-cta">Explore Brands</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-links">
+          <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+          <li><a href="#brands" class="mobile-nav-link">Brands</a></li>
+          <li><a href="#featured" class="mobile-nav-link">Featured Ads</a></li>
+          <li><a href="#experience" class="mobile-nav-link">About</a></li>
+        </ul>
+        <a href="#brands" class="btn btn-primary mobile-drawer-cta">Explore Brands</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 2: Hero Section -->
+    <section class="hero-section" id="hero" aria-labelledby="heroHeading">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-animate">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>DIGITAL ADVERTISING EXHIBITION 2026</span>
+          </div>
+
+          <h1 class="hero-heading hero-animate" id="heroHeading">
+            One Space.<br>
+            <span class="text-accent-blue">Endless Brands.</span>
+          </h1>
+
+          <p class="hero-subtitle hero-animate">
+            Discover the brands shaping tomorrow.
+          </p>
+
+          <div class="hero-actions hero-animate">
+            <a href="#brands" class="btn btn-primary btn-lg">Explore All Brands</a>
+            <a href="#experience" class="btn btn-secondary btn-lg">Experience the Exhibition</a>
+          </div>
+
+          <div class="hero-metrics hero-animate" aria-label="Exhibition highlights">
+            <div class="metric-item">
+              <span class="metric-value">08</span>
+              <span class="metric-label">Curated Brands</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">06</span>
+              <span class="metric-label">Global Industries</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">4K</span>
+              <span class="metric-label">Interactive Ads</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Exhibition Visuals -->
+        <div class="hero-visuals" aria-hidden="true">
+          <div class="hero-orbit-ring"></div>
+
+          <figure class="floating-card floating-card-primary">
+            <img src="assets/tech-nova.jpg" alt="" loading="eager">
+            <figcaption class="floating-caption">
+              <span class="floating-tag">TECH NOVA</span>
+              <span class="floating-sub">Spatial Audio Series</span>
+            </figcaption>
+          </figure>
+
+          <figure class="floating-card floating-card-secondary">
+            <img src="assets/aurevia.jpg" alt="" loading="eager">
+            <figcaption class="floating-caption">
+              <span class="floating-tag">AURÉVIA</span>
+              <span class="floating-sub">Artisan Cacao</span>
+            </figcaption>
+          </figure>
+
+          <figure class="floating-card floating-card-tertiary">
+            <img src="assets/glow-beauty.jpg" alt="" loading="eager">
+            <figcaption class="floating-caption">
+              <span class="floating-tag">GLOW BEAUTY</span>
+              <span class="floating-sub">Clinical Radiance</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Brand Categories & Search -->
+    <section class="categories-section" id="categories" aria-label="Filter and search brands">
+      <div class="container">
+        <div class="filter-toolbar reveal-section">
+          <div class="category-filters" role="tablist" aria-label="Brand categories">
+            <button type="button" class="filter-btn active" data-category="All Brands" role="tab" aria-selected="true">All Brands</button>
+            <button type="button" class="filter-btn" data-category="Chocolate" role="tab" aria-selected="false">Chocolate</button>
+            <button type="button" class="filter-btn" data-category="Beauty" role="tab" aria-selected="false">Beauty</button>
+            <button type="button" class="filter-btn" data-category="Fashion" role="tab" aria-selected="false">Fashion</button>
+            <button type="button" class="filter-btn" data-category="Electronics" role="tab" aria-selected="false">Electronics</button>
+            <button type="button" class="filter-btn" data-category="Food" role="tab" aria-selected="false">Food</button>
+            <button type="button" class="filter-btn" data-category="Lifestyle" role="tab" aria-selected="false">Lifestyle</button>
+          </div>
+
+          <div class="search-wrapper">
+            <label for="brandSearch" class="sr-only">Search brands by name</label>
+            <span class="search-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </span>
+            <input
+              type="search"
+              id="brandSearch"
+              class="search-input"
+              placeholder="Search brands by name..."
+              autocomplete="off"
+            >
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" hidden>
+              &times;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Multi-Brand Advertisement Gallery -->
+    <section class="gallery-section" id="brands" aria-labelledby="galleryHeading">
+      <div class="container">
+        <div class="section-header reveal-section">
+          <div class="section-header-text">
+            <span class="section-label">EXHIBITION PAVILION</span>
+            <h2 class="section-heading" id="galleryHeading">Participating Brand Showcase</h2>
+          </div>
+          <p class="gallery-count" id="galleryCount" aria-live="polite">Showing 8 of 8 brands</p>
+        </div>
+
+        <div class="brand-grid" id="brandGrid">
+          <!-- Brand cards rendered dynamically by main.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p class="empty-state-title">No matching brand advertisements found.</p>
+          <p class="empty-state-desc">Try selecting another industry category or clearing your search query.</p>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Featured Advertisement -->
+    <section class="featured-section" id="featured" aria-labelledby="featuredHeading">
+      <div class="container">
+        <div class="section-header reveal-section">
+          <div class="section-header-text">
+            <span class="section-label">CENTERPIECE CAMPAIGN</span>
+            <h2 class="section-heading" id="featuredHeading">Experience the Brands</h2>
+            <p class="section-subtitle">Explore product stories, exclusive offers, and creative advertisements.</p>
+          </div>
+        </div>
+
+        <article class="featured-spotlight reveal-featured">
+          <div class="featured-media">
+            <img
+              src="assets/featured-showcase.jpg"
+              alt="EXPOVERSE Centerpiece Exhibition Pavilion featuring TECH NOVA spatial audio and flagship hardware"
+              class="featured-image"
+              loading="lazy"
+            >
+            <div class="featured-media-overlay">
+              <span class="promo-badge">EXHIBITION EXCLUSIVE &middot; 25% OFF</span>
+              <span class="featured-reel-tag">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                LIVE PAVILION PREVIEW
+              </span>
+            </div>
+          </div>
+
+          <div class="featured-content">
+            <div class="featured-brand-row">
+              <span class="featured-brand-badge">TECH NOVA</span>
+              <span class="featured-category-label">Electronics &middot; Flagship Booth A1</span>
+            </div>
+
+            <h3 class="featured-ad-headline">Sound Sculpted in Pure Titanium.</h3>
+
+            <p class="featured-ad-description">
+              Step inside TECH NOVA’s flagship exhibition campaign. Experience adaptive acoustic isolation,
+              aerospace-grade materials, and an interactive full-screen showcase crafted exclusively for EXPOVERSE visitors.
+            </p>
+
+            <div class="featured-highlights">
+              <div class="highlight-pill">360&deg; Spatial Acoustics</div>
+              <div class="highlight-pill">48-Hour Studio Battery</div>
+              <div class="highlight-pill">Exhibition Launch Edition</div>
+            </div>
+
+            <div class="featured-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="featuredViewBtn">
+                View Full Advertisement
+              </button>
+              <button type="button" class="btn btn-secondary btn-lg" id="launchSlideshowBtn">
+                Start Exhibition Slideshow
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 6: Exhibition Experience -->
+    <section class="experience-section" id="experience" aria-labelledby="experienceHeading">
+      <div class="container">
+        <div class="experience-card reveal-section">
+          <div class="experience-info">
+            <span class="section-label">INTERACTIVE EXHIBITION</span>
+            <h2 class="section-heading" id="experienceHeading">Discover. Explore. Experience.</h2>
+            <p class="experience-lead">
+              Designed for large-format exhibition displays and personal devices alike, EXPOVERSE connects
+              visitors directly with brand stories, seasonal campaigns, and limited-time pavilion offers.
+            </p>
+
+            <div class="experience-features">
+              <div class="exp-feature-item">
+                <span class="exp-feature-num">01</span>
+                <div>
+                  <h3 class="exp-feature-title">Full-Screen Ad Theater</h3>
+                  <p class="exp-feature-text">Launch automated brand slideshows with pause, resume, and keyboard navigation.</p>
+                </div>
+              </div>
+              <div class="exp-feature-item">
+                <span class="exp-feature-num">02</span>
+                <div>
+                  <h3 class="exp-feature-title">Curated Industry Discovery</h3>
+                  <p class="exp-feature-text">Filter seamlessly across six global sectors from artisan chocolate to smart fitness.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="experience-cta-group">
+              <a href="#brands" class="btn btn-primary btn-lg">Explore Participating Brands</a>
+              <button type="button" class="btn btn-secondary btn-lg" id="experienceTheaterBtn">
+                Launch Interactive Theater
+              </button>
+            </div>
+          </div>
+
+          <aside class="qr-panel" aria-label="Exhibition mobile pass QR code">
+            <div class="qr-code-box" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="148" height="148" xmlns="http://www.w3.org/2000/svg">
+                <rect width="120" height="120" rx="10" fill="#F5F7FA"/>
+                <!-- Top-left finder -->
+                <rect x="10" y="10" width="30" height="30" rx="4" fill="#10131C"/>
+                <rect x="15" y="15" width="20" height="20" rx="2" fill="#F5F7FA"/>
+                <rect x="20" y="20" width="10" height="10" rx="1" fill="#397BFF"/>
+                <!-- Top-right finder -->
+                <rect x="80" y="10" width="30" height="30" rx="4" fill="#10131C"/>
+                <rect x="85" y="15" width="20" height="20" rx="2" fill="#F5F7FA"/>
+                <rect x="90" y="20" width="10" height="10" rx="1" fill="#397BFF"/>
+                <!-- Bottom-left finder -->
+                <rect x="10" y="80" width="30" height="30" rx="4" fill="#10131C"/>
+                <rect x="15" y="85" width="20" height="20" rx="2" fill="#F5F7FA"/>
+                <rect x="20" y="90" width="10" height="10" rx="1" fill="#397BFF"/>
+                <!-- Data matrix pattern -->
+                <rect x="48" y="12" width="8" height="8" fill="#10131C"/>
+                <rect x="60" y="12" width="12" height="8" fill="#10131C"/>
+                <rect x="48" y="26" width="16" height="8" fill="#10131C"/>
+                <rect x="12" y="48" width="10" height="10" fill="#10131C"/>
+                <rect x="28" y="48" width="14" height="10" fill="#10131C"/>
+                <rect x="48" y="48" width="24" height="24" rx="4" fill="#397BFF"/>
+                <rect x="55" y="55" width="10" height="10" rx="2" fill="#F5F7FA"/>
+                <rect x="78" y="48" width="10" height="14" fill="#10131C"/>
+                <rect x="96" y="48" width="14" height="10" fill="#10131C"/>
+                <rect x="14" y="64" width="22" height="8" fill="#10131C"/>
+                <rect x="80" y="68" width="12" height="12" fill="#10131C"/>
+                <rect x="98" y="64" width="12" height="16" fill="#10131C"/>
+                <rect x="48" y="80" width="14" height="10" fill="#10131C"/>
+                <rect x="68" y="82" width="10" height="10" fill="#10131C"/>
+                <rect x="84" y="86" width="12" height="10" fill="#10131C"/>
+                <rect x="48" y="98" width="22" height="12" fill="#10131C"/>
+                <rect x="78" y="100" width="32" height="10" fill="#10131C"/>
+              </svg>
+            </div>
+            <span class="promo-badge">SCAN FOR DIGITAL PASS</span>
+            <h3 class="qr-title">Take the Exhibition With You</h3>
+            <p class="qr-desc">
+              Scan at any booth to unlock interactive brand lookbooks, exclusive exhibition offers, and product demos.
+            </p>
+            <div class="exhibition-hours">
+              <span>Pavilion Hours: 09:00 – 20:00</span>
+              <span>Hall A &bull; Booths 01–08</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 7: Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand-logo" aria-label="EXPOVERSE Home">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="24" height="24" rx="6" stroke="#397BFF" stroke-width="2"/>
+                <path d="M8.5 14L14 8.5L19.5 14L14 19.5L8.5 14Z" fill="#397BFF"/>
+              </svg>
+            </span>
+            <span class="logo-text">EXPOVERSE</span>
+          </a>
+          <p class="footer-tagline">EXPOVERSE — A World of Brands.</p>
+          <p class="footer-description">
+            A curated digital advertising exhibition uniting visionary consumer brands across gastronomy,
+            beauty, fashion, technology, and modern living.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#brands">Participating Brands</a></li>
+            <li><a href="#featured">Featured Ads</a></li>
+            <li><a href="#experience">About the Exhibition</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h3 class="footer-heading">Exhibition Contact</h3>
+          <ul class="footer-list">
+            <li>Email: <a href="mailto:concierge@expoverse.expo">concierge@expoverse.expo</a></li>
+            <li>Venue: Pavilion Hall A, Design District</li>
+            <li>Press &amp; Partnerships: +1 (800) 555-0194</li>
+          </ul>
+        </div>
+
+        <div class="footer-social-col">
+          <h3 class="footer-heading">Connect</h3>
+          <div class="social-links">
+            <a href="#hero" class="social-link" aria-label="EXPOVERSE on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#hero" class="social-link" aria-label="EXPOVERSE on X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733 -16z"></path>
+                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+              </svg>
+            </a>
+            <a href="#hero" class="social-link" aria-label="EXPOVERSE on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 EXPOVERSE. All rights reserved.</p>
+        <p>EXPOVERSE — A World of Brands.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Full-Screen Advertisement Modal & Slideshow -->
+  <div
+    class="ad-modal"
+    id="adModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalBrandName"
+    hidden
+  >
+    <div class="ad-modal-backdrop" id="modalBackdrop"></div>
+
+    <div class="ad-modal-shell" id="modalShell">
+      <!-- Top Bar -->
+      <div class="ad-modal-topbar">
+        <div class="modal-brand-meta">
+          <span class="modal-counter" id="modalCounter">01 / 08</span>
+          <span class="modal-category-pill" id="modalCategory">Category</span>
+        </div>
+
+        <div class="modal-slideshow-controls">
+          <button type="button" class="btn-icon-text" id="slideshowToggleBtn" aria-label="Pause automatic slideshow">
+            <span id="slideshowIcon" aria-hidden="true">&#10074;&#10074;</span>
+            <span id="slideshowLabel">Pause Slideshow</span>
+          </button>
+          <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close advertisement viewer">
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar for Auto Slideshow -->
+      <div class="slideshow-progress-track" aria-hidden="true">
+        <div class="slideshow-progress-bar" id="slideshowProgressBar"></div>
+      </div>
+
+      <!-- Main Modal Content -->
+      <div class="ad-modal-body">
+        <button type="button" class="modal-nav-btn modal-prev-btn" id="modalPrevBtn" aria-label="Previous advertisement">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <div class="ad-modal-grid">
+          <div class="modal-media-frame">
+            <img id="modalImage" src="" alt="" class="modal-image">
+          </div>
+
+          <div class="modal-details">
+            <div class="modal-identity">
+              <div class="modal-brand-mark" id="modalBrandMark" aria-hidden="true"></div>
+              <div>
+                <h2 class="modal-brand-name" id="modalBrandName">Brand Name</h2>
+                <p class="modal-industry" id="modalIndustry">Industry</p>
+              </div>
+            </div>
+
+            <span class="promo-badge" id="modalOfferBadge">EXHIBITION OFFER</span>
+
+            <h3 class="modal-headline" id="modalHeadline">Promotional Headline</h3>
+            <p class="modal-description" id="modalDescription">Advertisement description</p>
+
+            <div class="modal-campaign-specs" id="modalSpecs">
+              <!-- Populated dynamically -->
+            </div>
+
+            <div class="modal-footer-actions">
+              <button type="button" class="btn btn-primary" id="modalNextCta">Next Brand Showcase &rarr;</button>
+              <button type="button" class="btn btn-secondary" id="modalCloseSecondary">Return to Gallery</button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="modal-nav-btn modal-next-btn" id="modalNextBtn" aria-label="Next advertisement">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
